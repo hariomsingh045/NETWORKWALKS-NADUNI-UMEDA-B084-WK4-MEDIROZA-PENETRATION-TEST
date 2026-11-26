@@ -132,7 +132,7 @@ A detailed penetration testing report was prepared as part of the internship del
 
 ## 👨‍💻 Author
 
-**Utsav Kumar Thakur**
+**Hariom Singh**
 
 Junior Penetration Tester  
 NetworkWalks – Batch B084
